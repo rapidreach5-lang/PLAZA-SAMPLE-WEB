@@ -1,0 +1,249 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #0c0f14;
+  color: #f3f4f6;
+  line-height: 1.5;
+  padding-bottom: 4.5rem;
+}
+
+.container {
+  max-width: 540px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.hero {
+  background: linear-gradient(180deg, #161c26 0%, #0c0f14 100%);
+  border-bottom: 1px solid #1f2937;
+  padding: 2rem 0 1.75rem;
+}
+
+.top-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.85rem;
+}
+
+.rating-badge,
+.status-badge {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.3rem 0.65rem;
+  border-radius: 999px;
+}
+
+.rating-badge {
+  background: rgba(245, 158, 11, 0.16);
+  color: #fbbf24;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+}
+
+.status-badge {
+  background: rgba(34, 197, 94, 0.15);
+  color: #4ade80;
+  border: 1px solid rgba(34, 197, 94, 0.35);
+}
+
+.status-badge.is-closed {
+  background: rgba(239, 68, 68, 0.15);
+  color: #f87171;
+  border-color: rgba(239, 68, 68, 0.35);
+}
+
+h1 {
+  font-size: 1.85rem;
+  letter-spacing: 0.04em;
+  font-weight: 800;
+  margin-bottom: 0.45rem;
+}
+
+.tagline {
+  color: #9ca3af;
+  font-size: 0.96rem;
+  margin-bottom: 1.25rem;
+}
+
+.hero-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.65rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 0.82rem 0.9rem;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.btn-primary {
+  background: #f59e0b;
+  color: #111827;
+}
+
+.btn-secondary {
+  background: #1f2937;
+  color: #f9fafb;
+  border: 1px solid #374151;
+}
+
+.btn-outline {
+  width: 100%;
+  margin-top: 0.75rem;
+  background: transparent;
+  color: #fbbf24;
+  border: 1px solid rgba(245, 158, 11, 0.45);
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  margin-top: 1.1rem;
+}
+
+.card {
+  background: #131822;
+  border: 1px solid #1f2937;
+  border-radius: 14px;
+  padding: 1.15rem;
+}
+
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.9rem;
+  border-bottom: 1px solid #1f2937;
+  padding-bottom: 0.55rem;
+}
+
+.section-head h2 {
+  font-size: 1.12rem;
+}
+
+.muted {
+  font-size: 0.78rem;
+  color: #9ca3af;
+}
+
+.price-list,
+.hours-list {
+  list-style: none;
+}
+
+.price-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.price-list li:last-child {
+  border-bottom: none;
+}
+
+.price-list strong {
+  display: block;
+  font-size: 0.96rem;
+}
+
+.meta {
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+
+.price {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #fbbf24;
+  white-space: nowrap;
+}
+
+.hours-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.45rem 0;
+  font-size: 0.9rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.hours-list li:last-child {
+  border-bottom: none;
+}
+
+.closed {
+  color: #f87171;
+}
+
+.address-box {
+  margin-top: 0.9rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid #1f2937;
+  font-size: 0.9rem;
+}
+
+.address-box p + p {
+  margin-top: 0.3rem;
+}
+
+.inline-link {
+  color: #fbbf24;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.footer {
+  text-align: center;
+  color: #6b7280;
+  font-size: 0.8rem;
+  margin-top: 1.5rem;
+}
+
+.sticky-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(12, 15, 20, 0.95);
+  backdrop-filter: blur(8px);
+  border-top: 1px solid #1f2937;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+  padding: 0.65rem 1rem;
+  z-index: 50;
+}
+
+.sticky-bar a {
+  text-decoration: none;
+  text-align: center;
+  font-weight: 700;
+  font-size: 0.92rem;
+  padding: 0.68rem;
+  border-radius: 9px;
+}
+
+.sticky-call {
+  background: #1f2937;
+  color: #f9fafb;
+}
+
+.sticky-book {
+  background: #f59e0b;
+  color: #111827;
+}
